@@ -1,0 +1,1 @@
+{"name": "dog-cli", "version": "0.1.0", "description": "CLI for dog facts", "bin": {"dog": "./dog.js"}, "main": "dog.js", "scripts": {"start": "node dog.js"}, "keywords": ["dog", "fact", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
